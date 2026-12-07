@@ -1,0 +1,6 @@
+{
+  "name": "Phonocosm",
+  "description": "Interactive Solfeggio frequency sound generator and real-time WebGL cymatic resonance laboratory for phonocosm.com.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
